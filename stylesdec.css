@@ -1,0 +1,195 @@
+/* styles.css */
+
+/* Universal Selector */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body Styles */
+body{
+    font-family: 'Poppins', sans-serif;
+
+    background-image: url('https://images.unsplash.com/photo-1506744038136-46273834b3fb');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+
+    color: #222222;
+    padding: 20px;
+}
+
+/* Header Styles */
+#mainHeader{
+    background: linear-gradient(to right, #007BFF, #00C6FF);
+    padding: 15px;
+    margin-bottom: 20px;
+}
+
+/* Navigation Menu */
+.navMenu{
+    list-style-type: none;
+    display: flex;
+    gap: 20px;
+}
+
+/* Navigation List Items */
+.navMenu li{
+    margin: 10px;
+    padding: 5px;
+}
+
+/* Link Styles */
+a:link{
+    color: white;
+    text-decoration: none;
+}
+
+a:hover{
+    color: yellow;
+}
+
+a:active{
+    color: red;
+}
+
+a:visited{
+    color: lightgray;
+}
+
+/* Element Selector */
+h2{
+    background: linear-gradient(to right, #ff9966, #ff5e62);
+    color: white;
+    padding: 10px;
+    margin-top: 20px;
+
+    text-align: center;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+/* Grouping Selector */
+h3, p{
+    margin: 10px 0;
+    line-height: 1.8;
+}
+
+/* Event Card Styles */
+.eventCard{
+    background-color: rgba(255,255,255,0.8);
+
+    border: 2px solid #333;
+    padding: 20px;
+    margin: 20px 0;
+
+    border-radius: 10px;
+}
+
+/* Typography */
+.eventCard h3{
+    font-size: 24px;
+    font-style: italic;
+    font-weight: 600;
+}
+
+.eventCard p{
+    font-size: 16px;
+}
+
+/* Table Styles */
+table{
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    text-align: center;
+}
+
+th, td{
+    border: 1px solid black;
+    padding: 10px;
+}
+
+th{
+    background-color: #007BFF;
+    color: white;
+}
+
+/* Zebra Striping */
+tr:nth-child(even){
+    background-color: #f2f2f2;
+}
+
+/* Form Styles */
+.formField{
+    padding: 10px;
+    border: 1px solid gray;
+    width: 300px;
+}
+
+/* Outline Example */
+.formField:focus{
+    outline: 3px solid orange;
+}
+
+/* CTA Button */
+.cta-button{
+    background-color: #007BFF;
+    color: white;
+
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+}
+
+/* Multiple Column Layout */
+.newsArticle{
+    column-count: 2;
+    column-gap: 30px;
+    column-rule: 1px solid gray;
+
+    margin-top: 20px;
+    background-color: rgba(255,255,255,0.8);
+    padding: 20px;
+}
+
+/* Visibility Hidden Example */
+.hiddenBox{
+    visibility: hidden;
+    background-color: lightblue;
+    padding: 20px;
+    margin-top: 10px;
+}
+
+/* Display None Example */
+.noneBox{
+    display: none;
+    background-color: pink;
+    padding: 20px;
+}
+
+/* Responsive Design */
+@media screen and (max-width:768px){
+
+    body{
+        font-size: 14px;
+    }
+
+    .navMenu{
+        flex-direction: column;
+    }
+
+    .eventCard{
+        width: 90%;
+    }
+
+    img{
+        width: 80vw;
+        height: auto;
+    }
+
+    table{
+        font-size: 12px;
+    }
+}
