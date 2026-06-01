@@ -1,0 +1,20 @@
+body{
+    font-family: Arial;
+    padding: 20px;
+}
+
+.event-card{
+    border: 1px solid black;
+    padding: 10px;
+    margin: 10px;
+}
+
+.error{
+    color: red;
+    display: block;
+}
+
+#loading{
+    color: blue;
+    font-weight: bold;
+}

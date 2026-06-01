@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Community Event Portal</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- jQuery CDN -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+
+    <h1>Community Event Portal</h1>
+
+    <!-- Search -->
+    <input type="text" id="searchBox" placeholder="Search Event">
+
+    <!-- Category Filter -->
+    <select id="categoryFilter">
+        <option value="all">All</option>
+        <option value="Music">Music</option>
+        <option value="Workshop">Workshop</option>
+        <option value="Sports">Sports</option>
+    </select>
+
+    <!-- Loading Spinner -->
+    <div id="loading">Loading Events...</div>
+
+    <!-- Event Container -->
+    <div id="eventContainer"></div>
+
+    <hr>
+
+    <!-- Registration Form -->
+    <h2>Register for Event</h2>
+
+    <form id="registrationForm">
+
+        <input type="text" name="name" placeholder="Enter Name">
+        <span class="error" id="nameError"></span>
+
+        <input type="email" name="email" placeholder="Enter Email">
+        <span class="error" id="emailError"></span>
+
+        <select name="event">
+            <option value="">Select Event</option>
+            <option value="Music Fest">Music Fest</option>
+            <option value="Baking Workshop">Baking Workshop</option>
+        </select>
+
+        <span class="error" id="eventError"></span>
+
+        <button type="submit" id="registerBtn">Register</button>
+
+    </form>
+
+    <div id="message"></div>
+
+    <!-- JavaScript -->
+    <script src="main.js"></script>
+
+</body>
+</html>
